@@ -5,11 +5,17 @@ Viêc đo size áo cho cả tập thể nhân viên hay tập thể lớp không
 - Không phải nhân viên nào cũng có thể mặc thử áo mẫu, vì vậy họ có thể chọn size dựa vào việc đo các thông số cơ thể mình sau đó so sánh với bảng size và chọn ra size có thông số tương ứng nhất.
 3. Đo size dựa trên cân nặng
 - Bạn có thể chọn size áo dựa theo bảng size theo cân nặng, nhưng cách này thường không cho ra kết quả phù hợp, ngược lại thực hiện rất dễ dàng. Bạn chỉ nên sử dụng cách này như mang tính tham khảo.
-Dưới đây là [bảng size áo thun](https://www.bici.vn/kien-thuc/bang-size-ao-thun/) đồng phục được áp dụng tại công ty Đồng phục BiCi
+[Bảng size áo thun](https://www.bici.vn/kien-thuc/bang-size-ao-thun/) đồng phục tại công ty Đồng phục BiCi được chia thành các loại size nam, size nữ và size trẻ em, size người lớn.
 ☎️ Liên hệ ngay để được tư vấn tận tình và đặt hàng
+
 ✔Cách 1: LH hotline(zalo) 0905 01 68 01 – 0905 79 70 71
+
 ✔Cách 2: Đặt hàng trực tiếp tại phòng giao dịch:
+
 🏠Quận Sơn Trà: 02 Phạm Cự Lượng – Đà Nẵng.
+
 🏠Quận Hải Châu: 48 Nguyễn Hữu Thọ – Đà Nẵng.
+
 ✔Cách 3: Gửi thông tin yêu cầu đặt hàng qua mail:
+
 kinhdoanh.bici.vn@gmail.com
