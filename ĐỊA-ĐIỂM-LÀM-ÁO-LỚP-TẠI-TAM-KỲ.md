@@ -2,6 +2,8 @@
 
 Điều hối tiếc nhất trên đời này chính là để thanh xuân trôi qua một cách nhạt nhẽo và vô vị. Tưởng chừng như khi đọc lại những con chữ viết về thời niên thiếu mới biết, vốn dĩ chúng mình chưa từng được trải qua, khoảng thời gian mà bản thân chợt lặng lẽ trầm mặc trước sự huyên náo và nồng nhiệt của thanh xuân.
 
+![áo lớp Tam Kỳ](https://www.bici.vn/StoreData/images/PageData/ao-lop-tam-ky.jpg)
+
 Thanh xuân là khoảng thời gian nhiệt huyết nhất của đời người, buồn, vui, giận dỗi hay những hành đồng tưởng chừng như vô nghĩa, tất cả đều chỉ là để thể hiện bản thân.
 
 Vậy lớp bạn đã chuẩn bị gì để tạo nên những khoảnh khắc tuyệt vời nhất cho Hội trại sắp tới chưa?
