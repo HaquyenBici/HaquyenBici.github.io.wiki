@@ -16,7 +16,7 @@ Liên hệ với chúng tôi để được tư vấn, xem mẫu và đặt hàn
 
 Hotline: 0905 01 68 01 – 0905 79 70 71
 
-Email:kinhdoanh.bici.vn@gmail.com
+Email: kinhdoanh.bici.vn@gmail.com
 
 Fanpage: https://www.facebook.com/aoloptamky/
 
