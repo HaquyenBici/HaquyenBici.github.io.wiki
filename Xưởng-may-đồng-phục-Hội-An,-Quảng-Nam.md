@@ -2,6 +2,7 @@
 - Chất lượng sản phẩm là tiêu chí hàng đầu cần được quan tâm. Chất lượng áo đồng phục không chỉ là yếu tố cần mà còn rất quan trọng bởi đây chính là yếu tố quyết định tới giá trị sử dụng của sản phẩm. Chất lượng của áo đồng phục được đánh giá dựa trên:
 👕Loại vải may: mức độ co giãn, bề mặt vải, khả năng thấm hút mồ hôi,...
 👕Kiểu dáng, form áo và size áo
+![áo lớp hội an](https://www.bici.vn/StoreData/images/PageData/dong-phuc-hoi-an.jpg)
 - Sau chất lượng thì tính thẩm mỹ của áo đồng phục cũng rất được quan tâm. Một chiếc áo đồng phục đẹp phải đảm bảo 4 tiêu chí:
 👍Bố cục của chiếc áo, sự tập trung của họa tiết
 👍Tính đơn giản hay phức tạp của mẫu thiết kế
