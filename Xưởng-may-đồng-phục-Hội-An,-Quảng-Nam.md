@@ -20,7 +20,7 @@ Hotline: 0905 01 68 01
 
 Webiste: Đồng phục BiCi - www.bici.vn
 
-Email:kinhdoanh.bici.vn@gmail.com
+Email: kinhdoanh.bici.vn@gmail.com
 
 Fanpage: https://www.facebook.com/aolophoian/
 
