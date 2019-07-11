@@ -10,7 +10,7 @@ Vậy lớp bạn đã chuẩn bị gì để tạo nên những khoảnh khắc
 
 Trong hội trại việc quan trọng nhất là thể hiện tinh thần đoàn kết, yêu thương giữa các thành viên trong lớp. Áo lớp cũng là công cụ giúp lớp thể hiện tinh thần, thông điệp riêng của lớp mình.
 
-[Áo lớp Tam Kỳ](https://www.bici.vn/n/dia-chi-dong-phuc-ao-lop-tam-ky.html) là thương hiệu uy tín của công ty TNHH BiCi-Center, công ty đồng phục hàng đầu tại Đà Nẵng, với kinh nghiệm của mình, chúng tôi mong muốn giúp các bạn trẻ khắc dấu ấn cho thanh xuân của mình.
+[Áo lớp Tam Kỳ](https://www.bici.vn/n/dia-chi-dong-phuc-ao-lop-tam-ky.html) là thương hiệu uy tín của công ty TNHH BiCi-Center, [công ty đồng phục](https://www.bici.vn/) hàng đầu tại Đà Nẵng, với kinh nghiệm của mình, chúng tôi mong muốn giúp các bạn trẻ khắc dấu ấn cho thanh xuân của mình.
 
 Áo lớp Tam Kỳ nhận ship hàng trên toàn quốc, hỗ trợ phí ship với đơn hàng có số lượng lớn. Ngoài ra, chúng tôi miễn phí tư vấn, miễn phí thiết kế.
 
