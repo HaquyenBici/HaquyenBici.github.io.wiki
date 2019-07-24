@@ -14,4 +14,4 @@ Với nhiều kinh nghiệm trong lĩnh vực in may đồng phục, đội ngũ
 
 Đến với BiCi, bạn sẽ được trải nghiệm những dịch vụ tốt nhất: sở hữu áo đồng phục đẹp nhất được đo may chuyên nghiệp, tư vấn miễn phí tìm ra mẫu thiết kế áo phù hợp nhất với tập thể lớp bạn, nhiều mẫu mã và màu sắc cho bạn lựa chọn, giao hàng đúng hẹn, đổi trả dễ dàng nếu có lỗi do nhà sản xuất…
 
-Liên hệ ngay với BiCi theo hotline: **0905016801** để được hỗ trợ thêm nhé!
+Liên hệ ngay với **BiCi** theo hotline: **0905016801** để được hỗ trợ thêm nhé!
